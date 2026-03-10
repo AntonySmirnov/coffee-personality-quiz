@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 2 - Minimal & Clean</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #fafafa;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .label {
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0,0,0,0.7);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .card {
+    background: white;
+    border-radius: 4px;
+    padding: 56px 48px;
+    max-width: 520px;
+    width: 100%;
+    border: 1px solid #e8e8e8;
+  }
+  .progress-bar {
+    height: 2px;
+    background: #f0f0f0;
+    margin-bottom: 48px;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 60%;
+    background: #111;
+    border-radius: 999px;
+  }
+  .step { font-size: 11px; color: #bbb; font-weight: 500; margin-bottom: 24px; text-transform: uppercase; letter-spacing: 2px; }
+  h1 {
+    font-size: 24px;
+    font-weight: 300;
+    color: #111;
+    margin-bottom: 40px;
+    line-height: 1.4;
+    letter-spacing: -0.3px;
+  }
+  .option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 0;
+    border-bottom: 1px solid #f0f0f0;
+    cursor: pointer;
+    font-size: 15px;
+    color: #444;
+    font-weight: 400;
+    transition: color 0.15s;
+  }
+  .option:hover { color: #111; }
+  .option.selected { color: #111; font-weight: 600; }
+  .option.selected::after { content: '✓'; font-size: 14px; color: #111; }
+  .option:not(.selected)::after { content: '→'; font-size: 14px; color: #ddd; }
+  .btn {
+    margin-top: 40px;
+    padding: 14px 32px;
+    border: 2px solid #111;
+    background: #111;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .btn:hover { background: white; color: #111; }
+</style>
+</head>
+<body>
+<div class="label">Style 2 — Minimal & Clean</div>
+<div class="card">
+  <div class="progress-bar"><div class="progress-fill"></div></div>
+  <div class="step">Question 3 of 5</div>
+  <h1>Your dream weekend trip is...</h1>
+  <div class="option selected">Backpacking somewhere wild & remote</div>
+  <div class="option">Staying home and doing absolutely nothing</div>
+  <div class="option">A group trip with all your friends</div>
+  <div class="option">A well-planned city break with a solid itinerary</div>
+  <button class="btn">Continue</button>
+</div>
+</body>
+</html>
